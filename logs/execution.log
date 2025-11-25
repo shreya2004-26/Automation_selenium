@@ -1,0 +1,173 @@
+2025-08-16 18:20:20 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-16 18:20:21 [main] INFO  Utilities.ReusableFunctions - Title matched: HotelBooking
+2025-08-16 18:20:21 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-08-16 18:20:21 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-08-16 18:20:21 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet2.xml.rels
+2025-08-16 18:20:21 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-08-16 18:20:22 [main] INFO  BaseClass.LibraryClass - Filling form for: {FirstName=Jhon, LastName=Doe, Email=john@sample.com, PhoneNumber=9876543210, Room Type=Deluxe Double Room, Number of Guests=2, Check in Date=8/1/25, Check Out Date=8/5/25, Price/night=2000, Free Pickup=YES, Guest Rating=Excellent, Location=City Center, Your Message=Oahra is a good place, Validation=Valid}
+2025-08-16 18:20:22 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Jhon' entered in: First Name
+2025-08-16 18:20:22 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Doe' entered in: Last Name
+2025-08-16 18:20:22 [main] INFO  Utilities.ReusableFunctions - enterText(): 'john@sample.com' entered in: Email
+2025-08-16 18:20:22 [main] INFO  Utilities.ReusableFunctions - enterText(): '9876543210' entered in: Phone
+2025-08-16 18:20:23 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered 'Deluxe Double Room' in field.
+2025-08-16 18:20:23 [main] INFO  Utilities.ReusableFunctions - enterText(): '2' entered in: Number of Guests
+2025-08-16 18:20:23 [main] INFO  Utilities.ReusableFunctions - enterText(): '8/1/25' entered in: Check-In Date
+2025-08-16 18:20:23 [main] INFO  Utilities.ReusableFunctions - enterText(): '8/5/25' entered in: Check-Out Date
+2025-08-16 18:20:23 [main] INFO  Utilities.ReusableFunctions - chooseFromSlider(): '2000' set in: Price
+2025-08-16 18:20:23 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Pickup Yes
+2025-08-16 18:20:23 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered 'Excellent' in field.
+2025-08-16 18:20:23 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered 'City Center' in field.
+2025-08-16 18:20:24 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Oahra is a good place' entered in: Message
+2025-08-16 18:20:24 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Submit
+2025-08-16 18:20:24 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result First Name: Jhon
+2025-08-16 18:20:24 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Last Name: Doe
+2025-08-16 18:20:24 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Email: john@sample.com
+2025-08-16 18:20:24 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Phone: 9876543210
+2025-08-16 18:20:24 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Guest Count: 2
+2025-08-16 18:20:24 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Check-In: 8/1/25
+2025-08-16 18:20:24 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Check-Out: 8/5/25
+2025-08-16 18:20:24 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Price: 2000
+2025-08-16 18:20:24 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Rating: Excellent
+2025-08-16 18:20:24 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Location: City Center
+2025-08-16 18:20:24 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Message: Oahra is a good place
+2025-08-16 18:20:24 [main] INFO  BaseClass.LibraryClass - Filling form for: {FirstName=Sam, LastName=Avan, Email=sam@email.com, PhoneNumber=7894561230, Room Type=Single Room, Number of Guests=1, Check in Date=8/10/25, Check Out Date=8/15/25, Price/night=1000, Free Pickup=YES, Guest Rating=Very Good, Location=City Center, Your Message=Enies lobby is a great arc, Validation=Valid}
+2025-08-16 18:20:24 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Sam' entered in: First Name
+2025-08-16 18:20:24 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Avan' entered in: Last Name
+2025-08-16 18:20:24 [main] INFO  Utilities.ReusableFunctions - enterText(): 'sam@email.com' entered in: Email
+2025-08-16 18:20:25 [main] INFO  Utilities.ReusableFunctions - enterText(): '7894561230' entered in: Phone
+2025-08-16 18:20:25 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered 'Single Room' in field.
+2025-08-16 18:20:25 [main] INFO  Utilities.ReusableFunctions - enterText(): '1' entered in: Number of Guests
+2025-08-16 18:20:25 [main] INFO  Utilities.ReusableFunctions - enterText(): '8/10/25' entered in: Check-In Date
+2025-08-16 18:20:25 [main] INFO  Utilities.ReusableFunctions - enterText(): '8/15/25' entered in: Check-Out Date
+2025-08-16 18:20:25 [main] INFO  Utilities.ReusableFunctions - chooseFromSlider(): '1000' set in: Price
+2025-08-16 18:20:25 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Pickup Yes
+2025-08-16 18:20:25 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered 'Very Good' in field.
+2025-08-16 18:20:25 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered 'City Center' in field.
+2025-08-16 18:20:26 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Enies lobby is a great arc' entered in: Message
+2025-08-16 18:20:26 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Submit
+2025-08-16 18:20:26 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result First Name: Sam
+2025-08-16 18:20:26 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Last Name: Avan
+2025-08-16 18:20:26 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Email: sam@email.com
+2025-08-16 18:20:26 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Phone: 7894561230
+2025-08-16 18:20:26 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Guest Count: 1
+2025-08-16 18:20:26 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Check-In: 8/10/25
+2025-08-16 18:20:26 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Check-Out: 8/15/25
+2025-08-16 18:20:26 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Price: 1000
+2025-08-16 18:20:26 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Rating: Very Good
+2025-08-16 18:20:26 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Location: City Center
+2025-08-16 18:20:26 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Message: Enies lobby is a great arc
+2025-08-16 18:20:26 [main] INFO  BaseClass.LibraryClass - Validating result table for: {FirstName=Sam, LastName=Avan, Email=sam@email.com, PhoneNumber=7894561230, Room Type=Single Room, Number of Guests=1, Check in Date=8/10/25, Check Out Date=8/15/25, Price/night=1000, Free Pickup=YES, Guest Rating=Very Good, Location=City Center, Your Message=Enies lobby is a great arc, Validation=Valid}
+2025-08-16 18:20:27 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-16 18:20:28 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-16 18:20:28 [main] INFO  Utilities.ReusableFunctions - Title matched: HotelBooking
+2025-08-16 18:20:28 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-08-16 18:20:28 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-08-16 18:20:28 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet2.xml.rels
+2025-08-16 18:20:28 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-08-16 18:20:28 [main] INFO  BaseClass.LibraryClass - Filling form for: {FirstName=123, LastName=456, Email=asdfasdfasd, PhoneNumber=abcae, Room Type=Deluxe Double Room, Number of Guests=2, Check in Date=8/1/25, Check Out Date=8/5/25, Price/night=2000, Free Pickup=YES, Guest Rating=Excellent, Location=City Center, Your Message=Oahra is a good place, Validation=Invalid}
+2025-08-16 18:20:29 [main] INFO  Utilities.ReusableFunctions - enterText(): '123' entered in: First Name
+2025-08-16 18:20:29 [main] INFO  Utilities.ReusableFunctions - enterText(): '456' entered in: Last Name
+2025-08-16 18:20:29 [main] INFO  Utilities.ReusableFunctions - enterText(): 'asdfasdfasd' entered in: Email
+2025-08-16 18:20:29 [main] INFO  Utilities.ReusableFunctions - enterText(): 'abcae' entered in: Phone
+2025-08-16 18:20:29 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered 'Deluxe Double Room' in field.
+2025-08-16 18:20:29 [main] INFO  Utilities.ReusableFunctions - enterText(): '2' entered in: Number of Guests
+2025-08-16 18:20:29 [main] INFO  Utilities.ReusableFunctions - enterText(): '8/1/25' entered in: Check-In Date
+2025-08-16 18:20:30 [main] INFO  Utilities.ReusableFunctions - enterText(): '8/5/25' entered in: Check-Out Date
+2025-08-16 18:20:30 [main] INFO  Utilities.ReusableFunctions - chooseFromSlider(): '2000' set in: Price
+2025-08-16 18:20:30 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Pickup Yes
+2025-08-16 18:20:30 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered 'Excellent' in field.
+2025-08-16 18:20:30 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered 'City Center' in field.
+2025-08-16 18:20:30 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Oahra is a good place' entered in: Message
+2025-08-16 18:20:30 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Submit
+2025-08-16 18:20:30 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result First Name: 123
+2025-08-16 18:20:30 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Last Name: 456
+2025-08-16 18:20:30 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Email: asdfasdfasd
+2025-08-16 18:20:30 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Phone: abcae
+2025-08-16 18:20:30 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Guest Count: 2
+2025-08-16 18:20:30 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Check-In: 8/1/25
+2025-08-16 18:20:31 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Check-Out: 8/5/25
+2025-08-16 18:20:31 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Price: 2000
+2025-08-16 18:20:31 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Rating: Excellent
+2025-08-16 18:20:31 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Location: City Center
+2025-08-16 18:20:31 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Message: Oahra is a good place
+2025-08-16 18:20:31 [main] INFO  BaseClass.LibraryClass - Filling form for: {FirstName=2345, LastName=asf21v, Email=invalidemail, PhoneNumber=23adsfa, Room Type=Single Room, Number of Guests=1, Check in Date=8/10/25, Check Out Date=8/15/25, Price/night=1000, Free Pickup=YES, Guest Rating=Very Good, Location=City Center, Your Message=Enies lobby is a great arc, Validation=Invalid}
+2025-08-16 18:20:31 [main] INFO  Utilities.ReusableFunctions - enterText(): '2345' entered in: First Name
+2025-08-16 18:20:31 [main] INFO  Utilities.ReusableFunctions - enterText(): 'asf21v' entered in: Last Name
+2025-08-16 18:20:31 [main] INFO  Utilities.ReusableFunctions - enterText(): 'invalidemail' entered in: Email
+2025-08-16 18:20:31 [main] INFO  Utilities.ReusableFunctions - enterText(): '23adsfa' entered in: Phone
+2025-08-16 18:20:31 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered 'Single Room' in field.
+2025-08-16 18:20:32 [main] INFO  Utilities.ReusableFunctions - enterText(): '1' entered in: Number of Guests
+2025-08-16 18:20:32 [main] INFO  Utilities.ReusableFunctions - enterText(): '8/10/25' entered in: Check-In Date
+2025-08-16 18:20:32 [main] INFO  Utilities.ReusableFunctions - enterText(): '8/15/25' entered in: Check-Out Date
+2025-08-16 18:20:32 [main] INFO  Utilities.ReusableFunctions - chooseFromSlider(): '1000' set in: Price
+2025-08-16 18:20:32 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Pickup Yes
+2025-08-16 18:20:32 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered 'Very Good' in field.
+2025-08-16 18:20:32 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered 'City Center' in field.
+2025-08-16 18:20:32 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Enies lobby is a great arc' entered in: Message
+2025-08-16 18:20:32 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Submit
+2025-08-16 18:20:33 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result First Name: 2345
+2025-08-16 18:20:33 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Last Name: asf21v
+2025-08-16 18:20:33 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Email: invalidemail
+2025-08-16 18:20:33 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Phone: 23adsfa
+2025-08-16 18:20:33 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Guest Count: 1
+2025-08-16 18:20:33 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Check-In: 8/10/25
+2025-08-16 18:20:33 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Check-Out: 8/15/25
+2025-08-16 18:20:33 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Price: 1000
+2025-08-16 18:20:33 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Rating: Very Good
+2025-08-16 18:20:33 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Location: City Center
+2025-08-16 18:20:33 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Message: Enies lobby is a great arc
+2025-08-16 18:20:33 [main] INFO  BaseClass.LibraryClass - Validating result table for: {FirstName=2345, LastName=asf21v, Email=invalidemail, PhoneNumber=23adsfa, Room Type=Single Room, Number of Guests=1, Check in Date=8/10/25, Check Out Date=8/15/25, Price/night=1000, Free Pickup=YES, Guest Rating=Very Good, Location=City Center, Your Message=Enies lobby is a great arc, Validation=Invalid}
+2025-08-16 18:20:33 [main] INFO  BaseClass.LibraryClass - Screenshot saved: C:\Users\ASUS\Downloads\EventManagementSystem_Selenium/target/screenshots/Testing Hotel Booking Form for Invalid Data_20250816_182033.png
+2025-08-16 18:20:33 [main] INFO  BaseClass.LibraryClass - Browser closed.
+2025-08-16 18:20:35 [main] INFO  BaseClass.LibraryClass - ticket url extracted
+2025-08-16 18:20:36 [main] INFO  BaseClass.LibraryClass - Application launched
+2025-08-16 18:20:36 [main] INFO  Utilities.ReusableFunctions - Title matched: TicketBooking
+2025-08-16 18:20:36 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-08-16 18:20:36 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-08-16 18:20:36 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Bhopal' entered in: From
+2025-08-16 18:20:36 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Indore' entered in: To
+2025-08-16 18:20:36 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Bhopal' entered in: Boarding Point
+2025-08-16 18:20:36 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Indore' entered in: Dropping Point
+2025-08-16 18:20:37 [main] INFO  Utilities.ReusableFunctions - enterText(): '7/22/25' entered in: Date
+2025-08-16 18:20:37 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered '06.00AM' in field.
+2025-08-16 18:20:37 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered 'AC Seater' in field.
+2025-08-16 18:20:37 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Alice' entered in: Name
+2025-08-16 18:20:37 [main] INFO  Utilities.ReusableFunctions - enterText(): '9876543210' entered in: Phone
+2025-08-16 18:20:37 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Gender Female
+2025-08-16 18:20:37 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered 'India' in field.
+2025-08-16 18:20:38 [main] INFO  Utilities.ReusableFunctions - enterText(): 'MG Road' entered in: Address
+2025-08-16 18:20:38 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Submit Button
+2025-08-16 18:20:38 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result From: Bhopal
+2025-08-16 18:20:38 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result To: Indore
+2025-08-16 18:20:38 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Boarding: Bhopal
+2025-08-16 18:20:38 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Dropping: Indore
+2025-08-16 18:20:38 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Date: 7/22/25
+2025-08-16 18:20:38 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Bus Type: AC Seater
+2025-08-16 18:20:38 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Name: Alice
+2025-08-16 18:20:38 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Phone: 9876543210
+2025-08-16 18:20:38 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Country: India
+2025-08-16 18:20:38 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Address: MG Road
+2025-08-16 18:20:38 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Karnataka' entered in: From
+2025-08-16 18:20:38 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Delhi' entered in: To
+2025-08-16 18:20:38 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Karnataka' entered in: Boarding Point
+2025-08-16 18:20:38 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Delhi' entered in: Dropping Point
+2025-08-16 18:20:39 [main] INFO  Utilities.ReusableFunctions - enterText(): '7/22/25' entered in: Date
+2025-08-16 18:20:39 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered '10.00PM' in field.
+2025-08-16 18:20:39 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered 'AC Sleeper' in field.
+2025-08-16 18:20:39 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Ramesh' entered in: Name
+2025-08-16 18:20:39 [main] INFO  Utilities.ReusableFunctions - enterText(): '7439872570' entered in: Phone
+2025-08-16 18:20:39 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Gender Male
+2025-08-16 18:20:39 [main] INFO  Utilities.ReusableFunctions -  selectDropDownOption(): Entered 'India' in field.
+2025-08-16 18:20:40 [main] INFO  Utilities.ReusableFunctions - enterText(): 'Kanpur Central' entered in: Address
+2025-08-16 18:20:40 [main] INFO  Utilities.ReusableFunctions -  Clicked on: Submit Button
+2025-08-16 18:20:40 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result From: Karnataka
+2025-08-16 18:20:40 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result To: Delhi
+2025-08-16 18:20:40 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Boarding: Karnataka
+2025-08-16 18:20:40 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Dropping: Delhi
+2025-08-16 18:20:40 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Date: 7/22/25
+2025-08-16 18:20:40 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Bus Type: AC Sleeper
+2025-08-16 18:20:40 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Name: Ramesh
+2025-08-16 18:20:40 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Phone: 7439872570
+2025-08-16 18:20:40 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Country: India
+2025-08-16 18:20:40 [main] INFO  Utilities.ReusableFunctions -  Text retrieved from Result Address: Kanpur Central
+2025-08-16 18:20:40 [main] INFO  BaseClass.LibraryClass - Browser closed.

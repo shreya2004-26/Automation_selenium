@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="2" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-16T18:20:14 IST" name="Default suite" finished-at="2025-08-16T18:20:40 IST" duration-ms="25718">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TestRunner.DataDriven_TestRunner@305b7c14]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2025-08-16T18:20:14 IST" name="Default test" finished-at="2025-08-16T18:20:40 IST" duration-ms="25718">
+      <class name="TestRunner.DataDriven_TestRunner">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:TestRunner.DataDriven_TestRunner@305b7c14]" started-at="2025-08-16T18:20:14 IST" name="setUpClass" finished-at="2025-08-16T18:20:15 IST" duration-ms="863" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@7fc56d61]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TestRunner.DataDriven_TestRunner@305b7c14]" started-at="2025-08-16T18:20:15 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-16T18:20:27 IST" duration-ms="11473" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Testing Hotel Booking Form for Valid Data"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Data Driven Testing for Hotel Booking Form"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TestRunner.DataDriven_TestRunner@305b7c14]" started-at="2025-08-16T18:20:27 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-16T18:20:33 IST" duration-ms="6344" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Testing Hotel Booking Form for Invalid Data"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Data Driven Testing for Hotel Booking Form"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[The following asserts failed:
+BUG: Invalid email accepted expected [false] but found [true],
+BUG: Invalid email accepted expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: The following asserts failed:
+BUG: Invalid email accepted expected [false] but found [true],
+BUG: Invalid email accepted expected [false] but found [true]
+at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
+at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
+at Stepdefinitions.DataDriven_HotelBookingSteps.validate_the_hotel_result_table(DataDriven_HotelBookingSteps.java:159)
+at ✽.Validate the Hotel result table(file:///C:/Users/ASUS/Downloads/EventManagementSystem_Selenium/src/test/resources/DataDriven_Features/HotelBooking.feature:11)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TestRunner.DataDriven_TestRunner@305b7c14]" started-at="2025-08-16T18:20:33 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-16T18:20:40 IST" duration-ms="6954" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Testing Ticket Booking Form with valid data"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Data Driven Testing for Ticket Booking Form"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:TestRunner.DataDriven_TestRunner@305b7c14]" started-at="2025-08-16T18:20:40 IST" name="tearDownClass" finished-at="2025-08-16T18:20:40 IST" duration-ms="18" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- TestRunner.DataDriven_TestRunner -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
